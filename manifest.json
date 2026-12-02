@@ -1,0 +1,9 @@
+{
+  "name": "文創市集離線 POS 收銀系統",
+  "short_name": "市集POS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f2eb",
+  "theme_color": "#3d2c2e",
+  "lang": "zh-Hant"
+}
